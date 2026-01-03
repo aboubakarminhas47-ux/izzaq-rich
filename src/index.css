@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family:font1 ;
+  src: url(../public/fonts/untitled-sans-medium.ttf) ;
+}
+@font-face {
+  font-family:font2 ;
+  src: url(../public/fonts/untitled-sans-regular.ttf) ;
+}
+@font-face {
+  font-family:font3 ;
+  src: url(../public/fonts/download.ttf) ;
+}
